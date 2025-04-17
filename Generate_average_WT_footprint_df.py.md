@@ -1,11 +1,11 @@
 <html>
 <body>
-<!--StartFragment--><h1 class="text-2xl font-bold mt-1 text-text-100" level="1">Single Sample Average Distribution Script Documentation</h1>
+<!--StartFragment--><h1 class="text-2xl font-bold mt-1 text-text-100" level="1">Generate Average WT footprint Dataframe</h1>
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Overview</h2>
-<p class="whitespace-pre-wrap break-words">The Single Sample Average Distribution Script is a specialized Python tool designed for analyzing footprint data from FiberHMM. The script generates an average distribution of footprint occupancy by taking multiple subsamples of a dataset and calculating the average occupancy across iterations.</p>
+<p class="whitespace-pre-wrap break-words">This script generates a standardized wild-type (WT) footprint occupancy reference for consistent variant comparisons across multiple Fiber-seq datasets. By drawing numerous subsamples of a specified size from a large WT Fiber-seq read population, the script calculates the proportion of reads with specific footprint sizes at each read position. It then averages these values across all subsamples to produce a comprehensive reference dataframe containing the mean occupancy value at each position along the WT sequence. This standardized reference enables consistent and reliable comparisons when analyzing footprint distributions across different variant Fiber-seq datasets.
+The script's statistical approach through multiple iterations of subsampling helps control for sampling variability and produces a more stable representation of the characteristic footprint distribution patterns along the WT sequence.
+</p>
 <p class="whitespace-pre-wrap break-words">Unlike related null distribution analysis which focuses on differences between pairs of subsamples, this script specifically calculates the average occupancy from individual subsamples across multiple iterations.</p>
-<h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Purpose</h2>
-<p class="whitespace-pre-wrap break-words">This tool addresses the need to understand the average distribution pattern of footprint occupancy in genomic data. By repeatedly sampling from a larger dataset and averaging the results, it produces a more stable representation of footprint distributions while controlling for sampling variability.</p>
 <h2 class="text-xl font-bold text-text-100 mt-1 -mb-0.5" level="2">Key Features</h2>
 <ul class="[&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc space-y-1.5 pl-7" depth="0">
 <li class="whitespace-normal break-words" index="0">Supports both sequential and parallel processing modes</li>
