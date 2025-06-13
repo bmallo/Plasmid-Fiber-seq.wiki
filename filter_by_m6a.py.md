@@ -16,7 +16,7 @@ A Python script for filtering reads from Fiber-seq BAM files based on the percen
 - samtools (must be in PATH)
 - Required Python packages:
   - `pyft` (for fiber-seq data handling)
-  - `pysam` (for BAM file operations)
+  - `pysam` (for BAM header operations)
   - `tqdm` (for progress bars)
 
 ## Usage
