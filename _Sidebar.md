@@ -5,5 +5,5 @@
 
 ## MPRA Footprint Analysis
 - [[Generate WT Null Distribution]]
-- [[Genereate_average_WT_footprint_df.py]]
+- [[Generate_average_WT_footprint_df.py]]
 - [[Precompute Null Statistics]]
