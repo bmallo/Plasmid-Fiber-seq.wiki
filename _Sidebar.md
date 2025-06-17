@@ -1,7 +1,7 @@
 ## Plasmid Fiber-seq Analysis
-- [[add_nc_tag.py]]
 - [[plasmid_fiberseq_processing.py]]
 - [[pyft_analysis.py]]
+- [[add_nc_tag.py]]
 
 ## MPRA Footprint Analysis
 - [[Generate WT Null Distribution]]
