@@ -4,6 +4,4 @@
 - [[add_nc_tag.py]]
 
 ## MPRA Footprint Analysis
-- [[Generate WT Null Distribution]]
-- [[Generate_average_WT_footprint_df.py]]
-- [[Precompute Null Statistics]]
+- 
