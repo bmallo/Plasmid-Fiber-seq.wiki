@@ -1,6 +1,3 @@
-
-
-
 # BAM Variant Tagger
 
 A Python tool for extracting and analyzing single nucleotide variants (SNVs), insertions, and deletions from PacBio BAM files. The script processes reads within a specified genomic region, identifies variants by parsing CIGAR strings, and adds variant information as BAM tags.
