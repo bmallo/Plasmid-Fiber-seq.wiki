@@ -9,3 +9,4 @@
 
 ## MPRA snakemake
 - [[plasmid_fiberseq_processor.py]]
+- [[variant_barcode_caller.py]]
